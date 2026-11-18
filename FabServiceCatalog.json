@@ -80,6 +80,34 @@
       }
     },
     {
+      "materialName": "FABDUCT_AHU EXHAUST",
+      "description": "FABDUCT_AHU EXHAUST",
+      "worksetName": "MT_DUCT",
+      "color": {
+        "R": 255,
+        "G": 165,
+        "B": 0
+      },
+      "abbreviations": [
+        "EXH-AHU",
+        "(F)EXH-AHU"
+      ]
+    },
+    {
+      "materialName": "FABDUCT_EXHAUST ENERGY RECOVERY",
+      "description": "FABDUCT_EXHAUST ENERGY RECOVERY",
+      "worksetName": "MT_DUCT",
+      "color": {
+        "R": 237,
+        "G": 125,
+        "B": 49
+      },
+      "abbreviations": [
+        "EXH-EER",
+        "(F)EXH-EER"
+      ]
+    },
+    {
       "materialName": "FABDUCT_EXHAUST FLUE",
       "description": "FABDUCT_EXHAUST FLUE",
       "worksetName": "MT_DUCT",
