@@ -1523,6 +1523,8 @@
       "abbreviations": [
         "CHWR",
         "(F)CHWR",
+        "CHWR - INT",
+        "(F)CHWR - INT",
         "CHR",
         "(F)CHR",
         "CCHR",
@@ -1541,6 +1543,8 @@
       "abbreviations": [
         "CHWS",
         "(F)CHWS",
+        "CHWS - INT",
+        "(F)CHWS - INT",
         "CH",
         "(F)CH",
         "CHS",
@@ -1783,6 +1787,8 @@
         "(F)HHWS",
         "HWS-ASHP",
         "(F)HWS-ASHP",
+        "HWS - INT",
+        "(F)HWS - INT",
         "HWS",
         "(F)HWS"
       ]
@@ -1861,6 +1867,8 @@
         "(F)SHWR",
         "HWR-ASHP",
         "(F)HWR-ASHP",
+        "HWR - INT",
+        "(F)HWR - INT",
         "HWR",
         "(F)HWR"
       ]
