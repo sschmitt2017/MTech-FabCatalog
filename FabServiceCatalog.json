@@ -600,6 +600,62 @@
       ]
     },
     {
+      "materialName": "FABDUCT_Double Wall Return Air Low Pressure",
+      "description": "FABDUCT_Double Wall Return Air Low Pressure",
+      "worksetName": "MT_DUCT",
+      "color": {
+        "R": 210,
+        "G": 80,
+        "B": 255
+      },
+      "abbreviations": [
+        "DWRALP",
+        "(F)DWRALP"
+      ]
+    },
+    {
+      "materialName": "FABDUCT_Double Wall Return Air Medium Pressure",
+      "description": "FABDUCT_Double Wall Return Air Medium Pressure",
+      "worksetName": "MT_DUCT",
+      "color": {
+        "R": 124,
+        "G": 0,
+        "B": 165
+      },
+      "abbreviations": [
+        "DWRAMP",
+        "(F)DWRAMP"
+      ]
+    },
+    {
+      "materialName": "FABDUCT_Double Wall Supply Air Low Pressure",
+      "description": "FABDUCT_Double Wall Supply Air Low Pressure",
+      "worksetName": "MT_DUCT",
+      "color": {
+        "R": 0,
+        "G": 60,
+        "B": 180
+      },
+      "abbreviations": [
+        "DWSALP",
+        "(F)DWSALP"
+      ]
+    },
+    {
+      "materialName": "FABDUCT_Double Wall Supply Air Medium Pressure",
+      "description": "FABDUCT_Double Wall Supply Air Medium Pressure",
+      "worksetName": "MT_DUCT",
+      "color": {
+        "R": 0,
+        "G": 130,
+        "B": 190
+      },
+      "abbreviations": [
+        "DWSAMP",
+        "(F)DWSAMP"
+      ]
+    },
+    {
       "materialName": "FABDUCT_OUTSIDE AIR LOW PRESSURE",
       "description": "FABDUCT_OUTSIDE AIR LOW PRESSURE",
       "worksetName": "MT_DUCT",
