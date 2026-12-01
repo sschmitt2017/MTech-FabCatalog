@@ -2272,6 +2272,34 @@
       ]
     },
     {
+      "materialName": "FABMPIPE_Fuel Oil Cleaning Return Double Containment",
+      "description": "FABMPIPE_Fuel Oil Cleaning Return Double Containment",
+      "worksetName": "MT_MPIPE",
+      "color": {
+        "R": 255,
+        "G": 125,
+        "B": 60
+      },
+      "abbreviations": [
+        "FOCR",
+        "(F)FOCR"
+      ]
+    },
+    {
+      "materialName": "FABMPIPE_Fuel Oil Cleaning Supply Double Containment",
+      "description": "FABMPIPE_Fuel Oil Cleaning Supply Double Containment",
+      "worksetName": "MT_MPIPE",
+      "color": {
+        "R": 140,
+        "G": 0,
+        "B": 100
+      },
+      "abbreviations": [
+        "FOCS",
+        "(F)FOCS"
+      ]
+    },
+    {
       "materialName": "FABMPIPE_HANGERS",
       "description": "FABMPIPE_HANGERS",
       "worksetName": "MT_HANGERS",
