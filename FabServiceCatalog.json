@@ -1550,6 +1550,20 @@
       ]
     },
     {
+      "materialName": "FABMPIPE_Makeup Water",
+      "description": "FABMPIPE_Makeup Water",
+      "worksetName": "MT_MPIPE",
+      "color": {
+        "R": 0,
+        "G": 62,
+        "B": 145
+      },
+      "abbreviations": [
+        "MW",
+        "(F)MW"
+      ]
+    },
+    {
       "materialName": "FABMPIPE_CROSSOVER PIPING RETURN",
       "description": "FABMPIPE_CROSSOVER PIPING RETURN",
       "worksetName": "MT_MPIPE",
