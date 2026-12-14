@@ -53,7 +53,7 @@
       "priority": 4,
       "enabled": true,
       "createIfMissing": true,
-      "match": { "fabrication": { "cids": [ 149, 972 ] } }
+      "match": { "fabrication": { "cids": [ 149, 972, 1972 ] } }
     },
     {
       "name": "DAMPERS",
